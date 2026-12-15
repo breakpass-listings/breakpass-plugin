@@ -53,4 +53,4 @@ BreakPass is **not designed or guaranteed for emergency or life-safety use**; de
 
 MIT, except `clawhub/breakpass/`, which is MIT-0. See [LICENSE](LICENSE).
 
-Support: [breakpass.ai/support](https://breakpass.ai/support/) or hello@breakpass.ai. Privacy: [breakpass.ai/privacy](https://breakpass.ai/privacy/). Terms: [breakpass.ai/terms](https://breakpass.ai/terms/).
+Support: [breakpass.ai/support](https://breakpass.ai/support/) or listings@breakpass.ai. Privacy: [breakpass.ai/privacy](https://breakpass.ai/privacy/). Terms: [breakpass.ai/terms](https://breakpass.ai/terms/).

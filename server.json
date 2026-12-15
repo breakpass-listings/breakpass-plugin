@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.breakpass/breakpass",
-  "title": "BreakPass",
-  "description": "Your AI agents reach you by call, SMS or WhatsApp. Requires a BreakPass account.",
+  "name": "ai.breakpass/whatsapp-sms-call-alerts",
+  "title": "BreakPass: WhatsApp, SMS and Call Alerts",
+  "description": "Your AI agents reach you with alerts by WhatsApp, SMS and call.",
   "version": "1.0.0",
-  "websiteUrl": "https://breakpass.ai/docs/mcp/?utm_source=mcp_official_registry&utm_medium=directory&utm_campaign=mcp_launch",
+  "websiteUrl": "https://breakpass.ai",
   "repository": {
     "url": "https://github.com/breakpassai/breakpass-plugin",
     "source": "github"

@@ -1,6 +1,7 @@
 # BreakPass plugin
 
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-breakpassai-breakpass-plugin-3c04e628/badge.svg)](https://www.tensorblock.co/mcp/servers/github-breakpassai-breakpass-plugin-3c04e628)
+[![AllMCPs Verified](https://allmcps.com/api/badge/breakpass)](https://allmcps.com/mcp/breakpass?verify=811490e8-160a-45a9-afb1-32f0ec53bed2)
 
 Let your AI agent reach you by **WhatsApp, SMS or phone call**, and see whether you got it. BreakPass is a product of X Labs L.L.C-FZ ([breakpass.ai](https://breakpass.ai)).
 

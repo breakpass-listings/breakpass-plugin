@@ -72,4 +72,4 @@ Already use PagerDuty, Opsgenie or Pushover? Keep them for your servers and your
 MIT, except `clawhub/breakpass/`, which is MIT-0. See [LICENSE](LICENSE).
 
 Website: [breakpass.ai](https://breakpass.ai). Pricing: [breakpass.ai/pricing](https://breakpass.ai/pricing/). Docs: [breakpass.ai/docs/mcp](https://breakpass.ai/docs/mcp/).
-Contact: [listings@breakpass.ai](mailto:listings@breakpass.ai) or [breakpass.ai/support](https://breakpass.ai/support/). Privacy: [breakpass.ai/privacy](https://breakpass.ai/privacy/). Terms: [breakpass.ai/terms](https://breakpass.ai/terms/).
+Contact: [hello@breakpass.ai](mailto:hello@breakpass.ai) or [breakpass.ai/support](https://breakpass.ai/support/). Privacy: [breakpass.ai/privacy](https://breakpass.ai/privacy/). Terms: [breakpass.ai/terms](https://breakpass.ai/terms/).

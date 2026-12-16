@@ -3,7 +3,20 @@
   "mcpServers": {
     "breakpass": {
       "type": "streamable-http",
-      "url": "https://mcp.breakpass.ai/mcp"
+      "url": "https://mcp.breakpass.ai/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.breakpass.ai/authorize",
+            "tokenUrl": "https://mcp.breakpass.ai/token",
+            "registrationUrl": "https://mcp.breakpass.ai/register",
+            "client": {
+              "mode": "dcr"
+            }
+          }
+        }
+      }
     }
   }
 }

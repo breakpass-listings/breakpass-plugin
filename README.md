@@ -44,7 +44,7 @@ BreakPass is **not designed or guaranteed for emergency or life-safety use**; de
 - `plugin.json`, `mcp.json`, `skills/`: Agent Plugins layout (OpenAI, Codex).
 - `.cursor-plugin/plugin.json`: Cursor. `.claude-plugin/plugin.json`, `.mcp.json`: Claude.
 - `gemini-extension.json`, `GEMINI.md`: Gemini CLI.
-- `server.json`: the official MCP Registry (`ai.breakpass/breakpass`).
+- `server.json`: the official MCP Registry (`ai.breakpass/whatsapp-sms-call-alerts`).
 - `clawhub/breakpass/SKILL.md`: the ClawHub skill (MIT-0).
 - `grok-template/`: Breaky, the Grok Bot template (the full template is published from Grok Bot; this file is its short form).
 - `assets/`: logos.
@@ -53,4 +53,4 @@ BreakPass is **not designed or guaranteed for emergency or life-safety use**; de
 
 MIT, except `clawhub/breakpass/`, which is MIT-0. See [LICENSE](LICENSE).
 
-Support: [breakpass.ai/support](https://breakpass.ai/support/) or hello@breakpass.ai. Privacy: [breakpass.ai/privacy](https://breakpass.ai/privacy/). Terms: [breakpass.ai/terms](https://breakpass.ai/terms/).
+Support: [breakpass.ai/support](https://breakpass.ai/support/) or listings@breakpass.ai. Privacy: [breakpass.ai/privacy](https://breakpass.ai/privacy/). Terms: [breakpass.ai/terms](https://breakpass.ai/terms/).

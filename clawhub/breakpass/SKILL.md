@@ -8,7 +8,7 @@ description: >-
   Opt-in only; not for marketing, and not designed or guaranteed for emergency use.
 license: MIT-0
 metadata:
-  homepage: "https://breakpass.ai/docs/mcp/?utm_source=mcp_clawhub&utm_medium=directory&utm_campaign=mcp_launch"
+  homepage: "https://breakpass.ai/docs/mcp/?utm_source=clawhub&utm_medium=directory&utm_campaign=listing"
   topics: "notifications, phone-calls, sms, whatsapp, human-in-the-loop"
   requires:
     account: "A BreakPass account (see https://breakpass.ai)."

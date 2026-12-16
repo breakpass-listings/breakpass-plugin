@@ -1,5 +1,7 @@
 # BreakPass plugin
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-breakpassai-breakpass-plugin-3c04e628/badge.svg)](https://www.tensorblock.co/mcp/servers/github-breakpassai-breakpass-plugin-3c04e628)
+
 Let your AI agent reach you by **WhatsApp, SMS or phone call**, and see whether you got it. BreakPass is a product of X Labs L.L.C-FZ ([breakpass.ai](https://breakpass.ai)).
 
 This repository holds the plugin and extension files only: manifests, a skill and the Grok Bot template. The BreakPass server is not in this repository. It is a remote MCP server at `https://mcp.breakpass.ai/mcp` (Streamable HTTP, OAuth 2.1 with PKCE).
